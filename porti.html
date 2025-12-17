@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nisha P | Frontend Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      scroll-behavior: smooth;
+    }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?fit=crop&w=1950&q=80') no-repeat center center/cover;
+      position: relative;
+      color: #fff;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+    .hero > .container { position: relative; z-index: 2; }
+    .hero h1 span { color: #38bdf8; }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      border: none;
+      width: 100%;
+      max-width: 250px;
+    }
+    .section { padding: 60px 20px; }
+    .card {
+      backdrop-filter: blur(8px);
+      background: rgba(0,0,0,0.5);
+      border: 1px solid rgba(56,189,248,0.4);
+      border-radius: 16px;
+      transition: transform .3s, box-shadow .3s;
+      color: #e5e7eb;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(56,189,248,.25);
+    }
+    .badge-skill {
+      background: #1e293b;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+      margin: 5px;
+      padding: 8px 12px;
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 0.85rem;
+    }
+    .timeline { border-left: 2px solid #38bdf8; padding-left: 20px; }
+    footer { background: #020617; padding: 20px; text-align: center; }
+    @media (max-width: 767px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p.lead { font-size: 1rem; }
+      .timeline { padding-left: 10px; border-left-width: 1px; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero" data-aos="fade-in">
+  <div class="container">
+    <h1 class="fw-bold">Hi, I'm <span>Nisha</span></h1>
+    <p class="lead text-info mt-2">Frontend Developer | Angular Specialist</p>
+    <p class="mb-4">2.3+ Years Experience • API Integration • Performance Optimization</p>
+    <a href="#projects" class="btn btn-primary btn-lg">View My Work</a>
+  </div>
+</section>
+
+<section id="about" class="section container text-center" data-aos="fade-up">
+  <h2 class="mb-4">About Me</h2>
+  <p class="col-12 col-md-8 mx-auto">Frontend Developer with strong experience in Angular, JavaScript, and TypeScript. I build secure, scalable, and high‑performance applications with clean UI and seamless API integrations.</p>
+</section>
+
+<section id="skills" class="section bg-dark" data-aos="fade-up">
+  <div class="container text-center">
+    <h2 class="mb-4">Skills</h2>
+    <div class="d-flex flex-wrap justify-content-center">
+      <span class="badge-skill">Angular</span>
+      <span class="badge-skill">Angular SSR</span>
+      <span class="badge-skill">JavaScript</span>
+      <span class="badge-skill">TypeScript</span>
+      <span class="badge-skill">HTML5</span>
+      <span class="badge-skill">CSS3</span>
+      <span class="badge-skill">Bootstrap</span>
+      <span class="badge-skill">REST APIs</span>
+      <span class="badge-skill">RBAC</span>
+      <span class="badge-skill">MySQL</span>
+      <span class="badge-skill">PHP</span>
+      <span class="badge-skill">ColdFusion</span>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section container" data-aos="fade-up">
+  <h2 class="mb-5 text-center">Experience</h2>
+  <div class="timeline">
+    <h5>Frontend Developer – Blaze Web Service</h5>
+    <p class="text-info">Jun 2023 – Oct 2025 | Madurai</p>
+    <ul>
+      <li>Developed Angular dashboards with reusable components</li>
+      <li>Integrated REST APIs with observables and services</li>
+      <li>Implemented role‑based access control</li>
+      <li>Improved performance by ~30% using lazy loading</li>
+    </ul>
+    <h6 class="mt-4">Order Management – ColdFusion</h6>
+    <ul>
+      <li>Maintained ColdFusion frontend modules</li>
+      <li>API integration using PHP</li>
+      <li>Worked with MySQL & SQL Server</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="section bg-dark" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center mb-5">Projects</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6">
+        <div class="card p-4 h-100 text-light">
+          <h5>Focusro – Monitoring Tool</h5>
+          <p>Angular application with real‑time dashboards, RBAC, and optimized API data flow.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card p-4 h-100 text-light">
+          <h5>Order Management System</h5>
+          <p>ColdFusion‑based system for managing and tracking orders with PHP APIs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section container text-center" data-aos="fade-up">
+  <h2 class="mb-4">Contact</h2>
+  <p><i class="fa fa-phone"></i> 9787896953</p>
+  <p><i class="fa fa-envelope"></i> nishapalpandian@gmail.com</p>
+  <p><i class="fa fa-location-dot"></i> Tamil Nadu, India</p>
+</section>
+
+<footer>
+  <p class="mb-0">© 2025 Nisha P | Frontend Developer</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+</body>
+</html>
